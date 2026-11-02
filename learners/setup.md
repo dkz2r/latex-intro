@@ -2,59 +2,113 @@
 title: Setup
 ---
 
+## Software Setup
+
 This workshop will be demonstrated using [TeXStudio](https://www.texstudio.org/) to write and
 render LaTeX documents. TeXStudio is a feature-rich, integrated LaTeX writing environment with
 syntax highlighting, an integrated PDF viewer, and inline error checking. It is available for
 Windows, macOS, and Linux.
 
-Because TeXStudio is an *editor*, it needs a separate LaTeX *distribution* to compile documents.
+Because TeXStudio is an **editor**, it needs a separate LaTeX **distribution** to compile documents.
 The distribution provides the compilers and various packages which we will use throughout this
 workshop.
 
-## Software Setup
+::: caution
 
-You can find installation instructions for TeXStudio on the TeXStudio website
-(https://www.texstudio.org/). We include a brief overview of the installation process on this page
-for convenience, but we recommend that you refer to the official documentation for the most
-up-to-date instructions, and defer to the official documentation if you encounter any issues
-during installation.
+The distribution is quite large and can take quite a while to install! Please make sure to do this
+ahead of the workshop!
 
-## Windows Installation
+:::
 
-Windows users need to install two pieces of software: a LaTeX distribution and TeXStudio.
+::: callout
 
-### Step 1 — Install a LaTeX Distribution
+It is not a requirement that you use TeXStudio - if you have an alternative IDE you would prefer,
+that is perfectly fine!
 
-A LaTeX distribution provides the compilers and packages needed to build your documents. Two
-popular options are TeX Live and MiKTeX. You are welcome to choose either distribution, but our
-demonstration will use TeX Live.
+:::
+
+## Step 1: The Editor
+
+We will be using TeXStudio for our demonstration.
+Directions for this may vary based on your operating system.
 
 ::: tab
 
-### TeX Live
+::: tab
 
-Visit the TeX Live website (https://www.tug.org/texlive/windows.html) and download the
-"install-tl-windows.exe" installer.
+1. [Download TeXStudio](https://texstudio.org/#download). Select the version appropriate for your
+     operation system. You can use either the installer or the portable version - both will work
+     similarly.
+2. When you open the program, you should see a message warning that "No LaTeX Distribution can be found." That's ok! That's the next step.
 
-![](./fig/tex_live_download_page.png){alt="The TeX Live website download page showing the link to install-tl-windows.exe"}
 
 Run the installer. When the dialog appears, select "Install" and click "Next".
 
-Click "Install" to begin the installation process. This will unpack some files before opening a
-new window called the "TeX Live Installer".
-
-![](./fig/tex_live_installer.png){alt="The TeX Live Installer window showing progress"}
-
-*If desired, you can change the installation directory by clicking on the "Change" button.*
-
-Note that the full TeX Live installation is large (over 5 GB) and may take some time to download
-and install, depending on your internet connection and computer speed.
+!!!
 
 When the installation is complete, you can close the installer windows.
 
-### MiKTeX
+!!!
 
-Visit the MiKTeX website (https://miktex.org/download) and download the Windows installer.
+:::
+
+## Step 2: The Distribution
+
+1. [Download the Distribution from TexLive](https://tug.org/texlive/windows.html).
+2. Run the installer. Ensure you have enough disk space to install all of the packages (The entire
+     distribution is quite large - around 11GB). *It will take several hours to complete, so ensure that you do this well before the workshop*
+
+![The TexLive Installer](./fig/TexLive-Installer.png){alt='The TexLive installer.'}
+
+![Installing the Distribution](./fig/TexLive-Installer-installing.png){alt='A Screenshot of the distribution being installed.'}
+
+## Verify Installation
+
+Open TeXStudio. You should see the main editor window with an empty document area.
+
+Create a new file by selecting "File" > "New" (or pressing `Ctrl+N`) and paste the following
+code into the editor. This document loads all of the packages used throughout the workshop, so
+compiling it successfully confirms that your installation is complete.
+
+```latex
+\documentclass{article}
+\usepackage{amsmath}                     % mathematics formatting
+\usepackage{array}                       % extended table column types
+\usepackage[ngerman,english]{babel}      % multilingual support
+\usepackage[style=authoryear]{biblatex}  % bibliography management
+\usepackage{booktabs}                    % professional table rules
+\usepackage[autostyle]{csquotes}         % context-sensitive quotation
+\usepackage{enumitem}                    % customisable lists
+\usepackage[margin=1in]{geometry}        % page layout
+\usepackage{graphicx}                    % including graphics
+\usepackage{hyperref}                    % hyperlinks and cross-references
+\usepackage{lipsum}                      % placeholder text
+\usepackage{multirow}                    % multi-row table cells
+\usepackage[parfill]{parskip}            % paragraph spacing
+\usepackage{siunitx}                     % scientific units
+\usepackage{tgtermes}                    % TeX Gyre Termes font
+\usepackage{wrapfig}                     % text-wrapped figures
+\usepackage[table]{xcolor}               % colour support
+
+\begin{document}
+Hello, \LaTeX!
+\end{document}
+```
+
+Press **F5** (or select "Tools" > "Build & View") to compile the document. TeXStudio will run
+the LaTeX compiler and, if successful, display the resulting PDF in the panel to the right of the
+editor.
+
+![](){alt="The TeXStudio editor with the Hello LaTeX code on the left and the compiled PDF showing 'Hello, LaTeX!' on the right"}
+
+If you see the text "Hello, LaTeX!" in the PDF panel, your installation is working correctly.
+
+### Troubleshooting
+
+If you encounter an error during compilation like
+"texstudio_iubQaA.tex: error: 6: File `biblatex.sty' not found. \usepackage`", this indicates that
+you are missing some of the required LaTeX packages and will need to install them in your
+distribution. This will depend on the distribution you chose earlier.
 
 ![](./fig/mik_tex_download_page.png){alt="The MiKTeX download page showing the Windows installer option"}
 
