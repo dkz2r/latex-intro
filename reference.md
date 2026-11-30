@@ -105,7 +105,7 @@ title: 'Reference'
   - Recommendation: load `hyperref` last in your preamble as it could lead to issues with other packages. But `cleveref` should be loaded after hyperref.
 
 
-### [Mathematics](episodes/10-mathematics.md)
+### [Mathematics](episodes/10-mathematics-and-scientific-units.md)
 
 - The `amsmath` package extends the mathematical expression support.
 - Inline math mode with `$...$` or `\(...\)`.
@@ -131,7 +131,7 @@ title: 'Reference'
 - Decimal-aligned columns in tables:
   - `\begin{tabular}{S[table-format=3.2] c}`
 
-### [Fonts, Formatting and Spacing](episodes/11-font-formatting-and-spacing.md)
+### [Fonts, Formatting and Spacing](episodes/11-font-format-and-spacing.md)
 
 - To change the font for the entire document use `\renewcommand{\familydefault}{<font>}`
 - The packages `tgtermes` or `fontspec` can be used for font management. Note that `fontspec` requires `LuaLaTeX` or `XeLaTeX`.
@@ -158,6 +158,6 @@ title: 'Reference'
 
 - Create a title page using the `titlepage` environment: `\begin{titlepage} \centering ... \vfill \end{titlepage}`.
 
-### [Documentation and Finding Help](episodes/16-documentation-and-finding-help.md)
+### [Documentation and Finding Help](episodes/12-documentation-and-finding-help.md)
 
 -
