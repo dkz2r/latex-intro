@@ -50,7 +50,7 @@ keep these elements consistent throughout your document. Let's add sections to o
 
 You should have something that looks like this:
 
-![](fig/03-logical-structure/sections.PNG){alt='Our document with sections added.'}
+![](fig/04-logical-structure/sections.PNG){alt='Our document with sections added.'}
 
 ::: callout
 

@@ -108,7 +108,7 @@ Let's start by setting the width of the text block to 6cm using the `geometry` p
 Give this a try in our example document to see what happens. When you render the document, you
 should see something like this:
 
-![](fig/06-extending-latex/geometry-set-width.PNG){alt='A document with a narrow text block.'}
+![](fig/06-extending-latex/geometry-set-width.png){alt='A document with a narrow text block.'}
 
 However this isn't what we really want, so we'll remove this line from our document.
 

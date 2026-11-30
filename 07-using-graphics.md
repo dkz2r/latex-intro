@@ -391,7 +391,7 @@ Your file should look like this:
 \end{document}
 ```
 
-And your output should look [like this](fig/06-using-graphics/challenge-image-command-output.PNG).
+And your output should look [like this](fig/08-using-graphics/challenge-image-command-output.PNG).
 
 Reminder: The syntax for creating a new command is:
 
