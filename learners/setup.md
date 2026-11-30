@@ -125,7 +125,7 @@ When the installation is complete, you can close the installer.
 Visit the TeXStudio website (!!!  link to the TeXStudio download page) to download the latest
 installer for Windows. For most machines, download the 64-bit Windows installer (`x86_64`).
 
-![](./fig/texstudio_download_page.png){alt="The TeXStudio download page showing the Windows installer options"}
+![](./fig/tex_studio_download_page.png){alt="The TeXStudio download page showing the Windows installer options"}
 
 Run the downloaded `.exe` file. Click "Next" through the prompts, then click "Install". When the
 installation is complete, click "Finish".

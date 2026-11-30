@@ -56,13 +56,13 @@ The line numbers in the error messages relate to exactly the highlighted lines i
 
 ### Errors in the TeXworks Editor
 
-![Error in the LaTeX document](fig/03-error-handling/document-errors-texworks.png){alt='The TeXWorks Editor showing a significant error in our document..'}
+![Error in the LaTeX document](fig/03-error-handling/document-errors-texworks.png){alt='The TeXWorks Editor showing a significant error in our document.'}
 
 The greens triangle we clicked on is now a red octagon, indicating that there is an error. There's
 also now a second tab that we can see in the editor pane now, called "Errors, warnings, badboxes".
 Clicking on this tab shows us something like this:
 
-![Error in the LaTeX document](fig/03-error-handling/document-errors-error-tab.png)
+![Error in the LaTeX document](fig/03-error-handling/document-errors-error-tab.png){alt='The TeXWorks Editor with the "Errors, warnings, badboxes" tab selected.'}
 
 ```
 ! Undefined control sequence.

@@ -108,7 +108,7 @@ Let's start by setting the width of the text block to 6cm using the `geometry` p
 Give this a try in our example document to see what happens. When you render the document, you
 should see something like this:
 
-![](fig/05-extending-latex/geometry-set-width.PNG){alt='A document with a narrow text block.'}
+![](fig/06-extending-latex/geometry-set-width.png){alt='A document with a narrow text block.'}
 
 However this isn't what we really want, so we'll remove this line from our document.
 
@@ -206,7 +206,7 @@ I can add content to my first \textbf{\underline{section}}!
 
 We can add this to each of our important terms in our document - maybe it looks something like this:
 
-![](fig/05-extending-latex/kw-highlight-underline.PNG){alt='Our document with keywords highlighted
+![](fig/06-extending-latex/kw-highlight-underline.PNG){alt='Our document with keywords highlighted
 in bold and underlined.'}
 
 
@@ -288,7 +288,7 @@ Let's replace our `\kw` command with this new definition:
 When we recompile the document we should see that the formatting of our keywords has changed all at
 once:
 
-![](fig/05-extending-latex/kw-highlight-blue.PNG){alt='Our document with keywords highlighted in
+![](fig/06-extending-latex/kw-highlight-blue.PNG){alt='Our document with keywords highlighted in
 blue.'}
 
 ::: callout
