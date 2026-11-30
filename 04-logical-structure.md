@@ -100,7 +100,7 @@ contents at the location where the command is placed.
 \end{document}
 ```
 
-![](fig/03-logical-structure/document-with-toc.png){alt='Our document with a table of contents.'}
+![](fig/04-logical-structure/document-with-toc.png){alt='Our document with a table of contents.'}
 
 ## Document Classes
 

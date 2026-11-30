@@ -421,7 +421,7 @@ There's no right answer to this challenge, so feel free to experiment with diffe
 
 Here's an example of what you can do:
 
-![](fig/08-tables/challenge-colorful-table.PNG)
+![](fig/08-tables/challenge-colorful-table.PNG){alt='The table from challenge 1 with colors added to the header and summary rows, and alternating row colors'}
 
 
 :::::::::::::::::::::::: solution
