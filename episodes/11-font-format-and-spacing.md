@@ -240,6 +240,12 @@ associated with the lessons. They appear in the "Instructor View"
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: Create a Title Page with Custom Formatting
+<!--
+[Application]
+Found in: "## Creating a Title Page" (\centering, \textbf, \vfill template),
+"## Explicit Text Formatting" (font sizes, \textbf, \textit),
+"## Adding Explicit Space" (\vspace, \vfill) + hint
+-->
 
 Using the content covered, create a title page with custom formatting. Your title page should have:
 
@@ -300,6 +306,10 @@ center all of the text inside the environment.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 2: Adjust Paragraph Spacing
+<!--
+[Application]
+Found in: ## Paragraph Spacing (parskip) + episode 2 (empty line = new paragraph)
+-->
 
 Consider the following document:
 
@@ -353,6 +363,12 @@ for each block of text.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 3: Making a custom quote block
+<!--
+[Application]
+Found in: "## Explicit Text Formatting" (\textit, \textsc, sizes),
+"## Adding Explicit Space" (\vspace) + hint
+Bonus: episode 6 (\newcommand)
+-->
 
 Create a customg quote block using a `center` environment and `\vspace` commands. See if you can
 make it look something like this:
