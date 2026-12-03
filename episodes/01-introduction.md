@@ -245,6 +245,10 @@ We'll take a closer look at the log file in a later episode.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: The Two Green Arrows
+<!--
+[Extension]
+Found in: explanation of the task
+-->
 
 In this episode, we used the Double Green Arrow to make our document. Right next to it there is a
 Single Green Arrow. Hover your mouse over each one.
@@ -269,6 +273,10 @@ second program.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 2: How Does TeXStudio Talk to Me?
+<!--
+[Application]
+Found in: ## TeXStudio > "5. The **Message Window** ..."
+-->
 
 Compile your document again.
 Look at the Message Window at the bottom of the screen and click through the tabs to see the different information available.
@@ -326,6 +334,10 @@ We'll look at a few more different errors in later episodes.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 3: The Integrated PDF viewer
+<!--
+[Extension]
+Found in: explanation of the task
+-->
 
 You can tell TeXStudio to use whatever external PDF viewer you like in the program settings, but the integrated viewer does have one neat feature.
 Add a blank line after the "Hello \LaTeX", then below that write some text of your own (It's not important what).
