@@ -114,6 +114,10 @@ It functions the same way as the others, but just has a slightly different forma
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: What needs to change?
+<!--
+[Recall]
+Found in: ## Lists (first example shows enumerate and itemize)
+-->
 
 We have the following in our LaTeX document:
 
@@ -159,6 +163,11 @@ You would need to change the `enumerate` environment to `itemize`:
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: What's wrong here?
+<!--
+[Application]
+Found in: ## Lists > \begin{...}/\end{...} + "`\item` commands do not need to be enclosed in braces"
+Note: Question text is copied from Challenge 1 and doesn't match the task. Solution says "parentheses", but the code has curly braces.
+-->
 
 We have the following in our LaTeX document:
 
@@ -195,6 +204,10 @@ That there isn't any indentation is not actually an error - in LaTeX (almost!) a
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: Can you do it?
+<!--
+[Extension]
+Found in: nowhere. The task needs nested lists, but it is possible to figure out how it could work.
+-->
 
 We would like to have the following appear in our LaTeX document:
 
@@ -237,6 +250,10 @@ How would you write this in LaTeX?
 
 
 ## Challenge: Enumerate your list manually
+<!--
+[Recall]
+Found in: # Lists > callout + explanation of the task
+-->
 
 We would like to have the following appear in our LaTeX document:
 
