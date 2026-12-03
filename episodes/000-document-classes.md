@@ -168,6 +168,10 @@ a later episode.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: Which don't belong?
+<!--
+[Recall]
+Found in: "## The Base Document Classes" + "## Function-rich Classes" (memoir)
+-->
 
 Which of the following are not a standard LaTeX document class?
 
@@ -192,6 +196,11 @@ Which of the following are not a standard LaTeX document class?
 
 
 ## Challenge 2: What happens?
+<!--
+[Application]
+Found in: "## What is a Document Class?" ("add new commands and environments") +
+episode 4 (\section) + episode 5 (itemize)
+-->
 
 Suppose we have the following LaTeX slide presentation, but we want to turn it into an article.
 We can change the document class from "slides" to "article", but what happens? And why?
@@ -252,6 +261,11 @@ Some popular apple varieties include:
 
 
 ## Challenge 3: Make your own beamer slides
+<!--
+[Application]
+Found in: template in the task + "## Creating a Presentation" (frame)
++ episode 5 (itemize)
+-->
 
 Consider the following minimal example of an initial `beamer` presentation. Let's create a new file
 called "beamer.tex" and copy the following code as a template into it:
