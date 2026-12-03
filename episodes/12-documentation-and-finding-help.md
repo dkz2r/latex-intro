@@ -54,6 +54,10 @@ for LaTeX is a great place to ask questions and find answers to common problems.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: Find it in the documentation!
+<!--
+[Application]
+Found in: "CTAN" and "Texdoc" (using the documentation)
+-->
 
 We have the geometry package loaded in our document, and we know we want to use to to set the
 margins of the document, but we want to set them to 2cm on the left and right, and 4cm on the top
@@ -80,6 +84,10 @@ or
 
 
 ## Challenge 2: Find a specific package.
+<!--
+[Application]
+Found in: "CTAN" and "Texdoc" (searching for a package)
+-->
 
 We have a very particular document we want to create - we are talking about specific positions on
 a chess board and we want to render these directly in the document. Can you find a package that
