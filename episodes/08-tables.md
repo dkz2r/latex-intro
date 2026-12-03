@@ -252,6 +252,10 @@ This will create a table that looks like this:
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: Can you do it?
+<!--
+[Application]
+Found in: "## Creating a Table", "## Adding Horizontal Lines", "## Merging Cells" (\multicolumn) + episode 2 (\textbf, \textit)
+-->
 
 Try to replicate the following table in LaTeX:
 
@@ -306,6 +310,10 @@ text "Total" is right-aligned and bold, and the value in the last column is ital
 :::::::::::::::::::::::::::::::::
 
 ## Challenge 2: Merging rows.
+<!--
+[Application]
+Found in: multirow callout in "## Merging Cells"
+-->
 
 Consider the following LaTeX code that creates a table using the command `\multirow`.
 Can you guess how this table will look like?
@@ -354,6 +362,10 @@ The table created by this code will look like this:
 
 
 ## Challenge 3: Adding merged rows to your table.
+<!--
+[Application]
+Found in: Challenge 2 (code) + multirow callout + hint in the task
+-->
 
 Consider again the LaTeX code for the table in challenge 2.
 Add four more rows to this table that contain information about the following four sorts of bread:
@@ -401,6 +413,11 @@ Use `\multirow` to subsume those bread types under the category "Bread".
 :::::::::::::::::::::::::::::::::
 
 ## Challenge 4: Making the Table Colorful
+<!--
+[Extension]
+Found in: explanation of the task (list of helpers) + episode 6 > "### Code Reuse" (xcolor)
+Note: typo in the helper list: \rowcolor{(<color>} has an extra '('.
+-->
 
 We used the `xcolor` package to add color to our text in an earlier episode. Can you use the
 `xcolor` package to make the header and summary rows of the table in Challenge 1 a different color?
