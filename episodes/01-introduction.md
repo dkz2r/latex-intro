@@ -275,7 +275,7 @@ second program.
 ## Challenge 2: How Does TeXStudio Talk to Me?
 <!--
 [Application]
-Found in: ## TeXStudio > "5. The **Message Window** ..."
+Found in: ## The Interface > ## TeXStudio > "5. The **Message Window** ..."
 -->
 
 Compile your document again.
