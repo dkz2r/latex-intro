@@ -320,6 +320,10 @@ We'll use this command in later sections.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: What does this mean?
+<!--
+[Application]
+Found in: "## Defining Custom Commands" > "\newcommand", #1 + ### Code Reuse > "\textcolor" + explanation of the task
+-->
 
 The definition of a new command in LaTeX is done with the `\newcommand` command. The syntax for this
 command is:
@@ -356,6 +360,11 @@ use it like this:
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: Can you write your own command with two arguments?
+<!--
+[Application]
+Found in: "## Defining Custom Commands" + previous challenge "What does this mean?" (two arguments, #1, #2)
+Note: Solution text has typos (\tetxbf, \tetxit) and says "first word" italic instead of second
+-->
 
 Suppose you want to define a new command that takes as input two words as arguments.
 This first word shall be written **bold** while the second word shall be written *italic*.
@@ -397,6 +406,10 @@ This newly defined command highlights these two words: \boit{Apple}{Banana}.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: Optional arguments
+<!--
+[Extension]
+Found in: explanation of the task + callout in "## Defining Custom Commands" (optional argument syntax)
+-->
 
 New commands can be made even more flexible by defining commands that take an optional argument.
 Then the general LaTeX code for this looks like this:
