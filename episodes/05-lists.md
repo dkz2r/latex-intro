@@ -184,7 +184,7 @@ You would need to change the `enumerate` environment to `itemize`:
 <!--
 [Application]
 Found in: ## Lists > \begin{...}/\end{...} + "`\item` commands do not need to be enclosed in braces"
-Note: Question text is copied from Challenge 1 and doesn't match the task. Solution says "parentheses", but the code has curly braces.
+Note: Solution says "parentheses", but the code has curly braces.
 -->
 
 We have the following in our LaTeX document:
