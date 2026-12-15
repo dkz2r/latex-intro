@@ -242,6 +242,10 @@ In this case, it doesn't matter in which order we nest the `\textbf` and `\texti
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: What's wrong with this document?
+<!--
+[Application]
+Found in: ## Looking at our document > - `\begin{document}`
+-->
 
 There is an error in the following LaTeX document. Can you find it?
 
@@ -275,6 +279,10 @@ document is missing the `\begin{document}` command.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: Displaying Special characters.
+<!--
+[Recall]
+Found in: ## Special Characters
+-->
 
 How would I display the following text in a LaTeX document?
 
@@ -299,6 +307,11 @@ the text correctly:
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: Text Formatting
+<!--
+[Extension]
+Found in: ## Looking at our document > - *Commands* start with a backslash `\` + explanation of the task ("we use a command called underline")
+Note: In markdown, *__underlined__* shows bold italic instead of underlined
+-->
 
 To make underlined text, we use a command called "underline".
 Add the following sentence to your LaTeX document:
@@ -320,6 +333,10 @@ This \textbf{sentence} contains text that is \textit{italic} and \underline{unde
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge: Paragraphs with `\par`.
+<!--
+[Application]
+Found in: ## Paragraphs ("empty line" and "\par") + explanation of the task
+-->
 
 In the section about Paragraphs from above we learned that empty lines are important to create paragraphs.
 However, there is also a LaTeX command called `\par` which might be of help for us.

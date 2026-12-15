@@ -189,6 +189,10 @@ examples.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: Can you do it?
+<!--
+[Application]
+Found in: "### Inline Math Mode" (superscripts, \frac, \sqrt) + "### Display Math Mode"
+-->
 
 See if you can write the following mathematical expression in LaTeX:
 
@@ -208,6 +212,10 @@ t' = \frac{t}{\sqrt{1 - \frac{v^2}{c^2}}}
 
 
 ## Challenge 2: What's wrong with this?
+<!--
+[Application]
+Found in: "### Inline Math Mode" (\frac)
+-->
 
 What's wrong with the following LaTeX code?
 
@@ -230,7 +238,12 @@ The code is missing the `\frac` command to create a fraction. The correct code s
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 3: The `amsmath` package and referencing equations
-
+<!--
+[Application]
+Found in: "### Math in Environments" (equation, \label, \ref) + "## The `amsmath` Package (Optional)" (align* only)
+Note: Task says "use a numbered align environment", but only align* is shown and the solution uses equation.
+(typo in title ### Math in Environments")
+-->
 
 Add the following equation to your document: E = mc^2.
 For this, use the `amsmath` package and a numbered `align` environment.
@@ -302,10 +315,10 @@ You load the package in your preamble
 
 Using the specifically provided macros of the package has several benefits.
 
-- **Consistent formatting**  
+- **Consistent formatting**
   All numbers and units are printed with the correct spacing and font shape.
 
-- **Locale and digit grouping**  
+- **Locale and digit grouping**
   You can automatically switch decimal markers (comma vs. point, depending on
   your current language/locale of the section) and group digits:
 
@@ -316,7 +329,7 @@ Using the specifically provided macros of the package has several benefits.
   \numrange{11}{33}
  ```
 
-- **Unit parsing**  
+- **Unit parsing**
   Composite units are built from predefined macros:
 
  ```latex
@@ -325,20 +338,20 @@ Using the specifically provided macros of the package has several benefits.
   \qty[per-mode = symbol]{1}{\kilo\gram\metre\per\second\squared}
 ```
 
-- **Uncertainties, lists and ranges**  
+- **Uncertainties, lists and ranges**
   Express measurement errors and intervals:
 
   ```latex
-  \qty{1.23(4)}{\metre} 
-  \qtylist{0.13;0.67;0.80}{\milli\metre} 
-  \qtyrange{20}{25}{\celsius} 
-  ``` 
+  \qty{1.23(4)}{\metre}
+  \qtylist{0.13;0.67;0.80}{\milli\metre}
+  \qtyrange{20}{25}{\celsius}
+  ```
 
 
-- **Tables with aligned numbers**  
+- **Tables with aligned numbers**
   Use the `S` column specifier in `tabular` environments to align on decimal
  markers:
- 
+
  ```latex
   \begin{tabular}{S[table-format=3.2] c}
   \toprule
@@ -353,8 +366,8 @@ Using the specifically provided macros of the package has several benefits.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 - Write the following quantities using ``\qty` or `\num=` and `\ang``:
-  1. Speed of light: \(c = 2.99792458 x 10^8\)\,m/s  
-  2. Standard atmospheric pressure: 1013.25 hPa  
+  1. Speed of light: \(c = 2.99792458 x 10^8\)\,m/s
+  2. Standard atmospheric pressure: 1013.25 hPa
   3. A right angle is 90° but navigating is done in the direction 1°2′3″ SSW.
 
 

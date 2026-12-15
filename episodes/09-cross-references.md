@@ -111,6 +111,10 @@ packages, so it's best to load it last in your preamble.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: Add a figure, then reference it.
+<!--
+[Application]
+Found in: "### Label and Ref" + episode 7 (figure, \centering, \caption) + both hints
+-->
 
 In your LaTeX document, include the image `example-image.PNG` and cross-reference it in the text.
 Make sure the figure has a caption and is labeled and centered properly. Use the
@@ -184,6 +188,10 @@ In the text, we can refer to the figure using its label: Figure \ref{fig:example
 
 
 ## Challenge 2: Where does the reference go?
+<!--
+[Application]
+Found in: "### Label and Ref" ("The label command always refers to the previous numbered entry")
+-->
 
 We mentioned that the `\label{}` command should always come after the numbered element you want to
 refer to. What do you think would happen if we put the `\label{}` command before the numbered
@@ -229,6 +237,10 @@ number of the previous section, which is the `Introduction` section. The fact th
 
 
 ## Challenge 3: What's wrong with this code?
+<!--
+[Recall]
+Found in: callout in "### Label and Ref" ("Note that the `ref` command does not insert the section or table name, but rather the number...")
+-->
 
 Here's a section from a larger document. Why might the references not be working as expected? (This
 is a tiny but common issue!)

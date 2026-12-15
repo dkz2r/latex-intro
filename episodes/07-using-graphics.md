@@ -276,7 +276,10 @@ place a float at the bottom of the page, even if there is not enough space for i
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 1: Can you do it?
-
+<!--
+[Application]
+Found in: "## "Floating" Images" (figure, \centering), callout with graphicx options (angle), "### Adding a Caption" + episode 2 (\textbf)
+-->
 Consider again our running example of `my-awesome-image`.
 Start a new document from scratch, and include this image into your LaTeX document by using the `figure` environment.
 Make sure that your image is centered and rotate the image by 45 degrees.
@@ -314,6 +317,10 @@ image.
 
 
 ## Challenge 2: What is wrong here?
+<!--
+[Application]
+Found in: "The Graphicx Package" (\usepackage{graphicx}), \centering callout, graphicx options callout (draft, width)
+-->
 
 Have a look at the following LaTeX code:
 
@@ -367,6 +374,10 @@ The corrected LaTeX code looks like this:
 ::::::::::::::::::::::::::::::::::::: challenge
 
 ## Challenge 3: Making a command for images
+<!--
+[Application]
+Found in: episode 6 (\newcommand, #1/#2) + "## "Floating" Images" + "### Adding a Caption" + hint
+-->
 
 In the previous section, we created a command to highlight keywords in our document. Let's create
 a new command to make it easier to include images in our document. We'll create a command called
@@ -445,7 +456,10 @@ Some code to get you started:
 
 
 ## Challenge 4: The `wrapfig` package.
-
+<!--
+[Extension]
+Found in: wrapfig callout in "### Controlling the Position of a Floating Image" + code in the task
+-->
 
 Have a look at the following LaTeX code that uses the `wrapfigure` environment.
 

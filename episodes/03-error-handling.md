@@ -281,6 +281,11 @@ messages in blue.
 
 
 # Challenge 1: Identify and fix the error?
+<!--
+[Extension]
+Found in: nowhere. Finding the error works (###Unidentified Control Sequence, "\fraction" example), but the fix (\sqrt)
+is not given.
+-->
 
 The following document contains an error. Can you identify it?
 
@@ -328,6 +333,11 @@ commands yet, but the correct command for the square root symbol is `\sqrt`.
 ::::::::::::::::::::::::::::::::::::: challenge
 
 # Challenge 2: Learning Error Messages
+<!--
+[Application]
+Found in: hint + episode 2 (\textbf, commands use '{}')
+Note: Hint says "We haven't covered commands yet", but \textbf was taught in episode 2.
+-->
 
 Try compiling the following document in your editor:
 
@@ -366,6 +376,11 @@ Error messages today are much better than they used to be, but you can't always 
 ::::::::::::::::::::::::::::::::::::: challenge
 
 # Challenge 3: Silent Errors
+<!--
+[Application]
+Found in: episode 2 ("Commands start with a backslash")
+Note: Solution text is unclear, and the BONUS answer is cut off
+-->
 
 Try out this code:
 
@@ -402,6 +417,12 @@ In LaTeX, curly braces not preceeded by a command
 
 
 # Challenge 4: Fix the errors
+<!--
+[Application]
+Found in: hint of Challenge 2 ("we need to have the correct number of opening...")
++ in episode 2: ## Basic Text Formatting > "...followed by arguments enclosed in curly braces"
+"\section" is only taught in episode 4
+-->
 
 The following document contains several errors. Can you identify and fix them?
 
